@@ -56,7 +56,7 @@ const Clock = () => {
         </div>
       }
 
-      <p>Note: This is based on a pre-calculated estimate, not on the actual stream. It should be accurate to within a few seconds if everything goes according to keikaku, but it might not be exact to the second and it could be off by way more if shit hits the fan. </p>
+      <p className='note'>Note: This is based on a pre-calculated estimate, not on the actual stream. It should be accurate to within a few seconds if everything goes according to keikaku, but it might not be exact to the second and it could be off by way more if shit hits the fan. </p>
     </div>
   );
 
