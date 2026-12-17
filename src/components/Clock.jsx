@@ -3,11 +3,11 @@ import React, { useState, useEffect } from 'react';
 const Clock = () => {
   const [time, setTime] = useState(new Date());
 
-  const pt1 = new Date("2028-01-09T18:55:00.000Z");
-  const pt2 = new Date("2028-01-09T21:37:14.000Z");
-  const pt3 = new Date("2028-01-10T00:42:16.000Z");
-  const end = new Date("2028-01-10T03:06:33.000Z");
-  const next = new Date("2029-01-09T16:55:00.000Z");
+  const pt1 = new Date("2027-01-09T18:55:00.000Z");
+  const pt2 = new Date("2027-01-09T21:37:14.000Z");
+  const pt3 = new Date("2027-01-10T00:42:16.000Z");
+  const end = new Date("2027-01-10T03:06:33.000Z");
+  const next = new Date("2028-01-09T16:55:00.000Z");
 
 
   useEffect(() => {
