@@ -3,6 +3,9 @@
   src: url("./assets/FOT-HummingStdEn-B.OTF");
 }
 
+body {
+  overflow: hidden;
+}
 
 #root {
   max-width: 720px;
@@ -16,8 +19,22 @@
 @media (max-height: 480px) {
   #root {
     max-width: 100%;
-    margin: 0;
+    width: 100%;
+    height: 100vh;
+    max-height: 100vh;
+    margin: 0 auto;
     border-radius: 0;
+  }
+}
+
+@media (max-height: 200px) {
+  #root {
+    padding-top: 0;
+  }
+
+  h3 {
+    margin-top: 0;
+    margin-bottom: 0;
   }
 }
 
@@ -34,6 +51,13 @@
   font-size: 2.8rem;
   font-family: hummingbird;
   filter: drop-shadow(0px 0px 7px deepskyblue) drop-shadow(0px 0px 17px deepskyblue);
+}
+
+@media (max-height: 320px) {
+  .clock {
+    font-size: 2rem;
+    margin-top: 0px;
+  }
 }
 
 @media (max-height: 380px) {
