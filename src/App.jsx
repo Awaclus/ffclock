@@ -11,7 +11,6 @@ function App() {
     <>
       <div>
         <Clock></Clock>
-        <a href="https://cytu.be/r/Fancutfags" target="_blank" rel="noopener noreferrer"><img src={fflogo} className='fflogo'></img></a>
       </div>
     </>
   )

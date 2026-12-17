@@ -3,11 +3,11 @@ import React, { useState, useEffect } from 'react';
 const Clock = () => {
   const [time, setTime] = useState(new Date());
 
-  const pt1 = new Date("2027-01-09T18:55:00.000Z");
-  const pt2 = new Date("2027-01-09T21:37:04.000Z");
-  const pt3 = new Date("2027-01-10T00:42:22.000Z");
-  const end = new Date("2027-01-10T03:03:06.000Z");
-  const next = new Date("2028-01-09T16:55:00.000Z");
+  const pt1 = new Date("2028-01-09T18:55:00.000Z");
+  const pt2 = new Date("2028-01-09T21:37:14.000Z");
+  const pt3 = new Date("2028-01-10T00:42:16.000Z");
+  const end = new Date("2028-01-10T03:06:33.000Z");
+  const next = new Date("2029-01-09T16:55:00.000Z");
 
 
   useEffect(() => {
@@ -57,8 +57,6 @@ const Clock = () => {
       }
 
       <p>Note: This is based on a pre-calculated estimate, not on the actual stream. It should be accurate to within a few seconds if everything goes according to keikaku, but it might not be exact to the second and it could be off by way more if shit hits the fan. </p>
-      <p>Also it is based on your own system's clock so you should synchronize your system time if you want it to be as accurate as possible.</p>
-      <p>The schedule might be preponed by two hours if Kaiten is available by the time I'm encoding the stream (seems unlikely).</p>
     </div>
   );
 
