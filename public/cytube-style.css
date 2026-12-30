@@ -1,6 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono&display=swap');
 
+@font-face {
+    font-family: meguca;
+    src: url('https://res.cloudinary.com/desutv/raw/upload/meguca.ttf');
+}
+
 /*
 This is the style for the FF CyTube channel.
 */
@@ -458,6 +463,17 @@ a:hover {
   background-color: #00202d;
 }
 
+#videowrap-header .label {
+  margin-top: 2px;
+  margin-right: 4px;
+  margin-left: 4px;
+  background-color: #004466;
+}
+
+#videowrap-header .label:hover {
+  background-color: #00202d;
+}
+
 #usercount {
   margin-left: 4px;
 }
@@ -520,6 +536,10 @@ a:hover {
 
 span[data-nb] {
   white-space: nowrap;
+}
+
+.meguca {
+    font-family: meguca;
 }
 
 #glowies {
